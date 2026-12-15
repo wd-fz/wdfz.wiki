@@ -1,25 +1,25 @@
 # 武大附中 · 里世界
 
-**玩家手册 · v0.8.3 快照**　[在线游玩](https://wd-fz.github.io/wdfz/) · [下载客户端](https://github.com/wd-fz/wdfz/releases) · [反馈问题](https://github.com/wd-fz/wdfz/issues)
+[进入游戏](https://wd-fz.github.io/wdfz/)　·　[网页版手册](https://wd-fz.github.io/wdfz/wiki/)　·　[下载客户端](https://github.com/wd-fz/wdfz/releases)
 
-第一次醒在教室里，先看左上角的时间和任务。听到广播要求回座，优先回到教学楼一楼自己的座位。等检查过去，再决定去哪里。
+**点名册上，你已经答过到了。那刚才在教室里举手的人是谁？**
 
-## 第一天怎么走
+这是一款第一人称校园生存恐怖游戏。你是高二（二）班的新生，交卷后在课桌上打了个盹。再睁眼，椅子没动，全班却都转过身来看你。广播还在报课表。你必须一边应付上课和检查，一边查清谁在借用你的名字，找到一条能回到现实的路。
 
-1. 选「新游戏」，在预知梦里选一项天赋。打开选角页可预览和试走林澈、乔禾、沈墨、许棠。选好角色、天赋后确认开局。
-2. 在试卷上写姓名并作答。交卷后留意广播。起身前看自己的课桌，主动背上书包，想轻装探索也可以只带手里两件。
-3. 朝教室门交互，走到北侧走廊。两端有楼梯，西侧楼梯附近有出口。按 **G** 定位，按 **J** 查任务，按 **N** 读手册。忘了当前目标可按 **H**。
-4. 先记住自己的教室、楼梯和一处可躲藏的柜子。试着在课间完成一次往返，再去更远的楼。需要返校时，地图上先核对楼名、楼层和连廊所在层。
+第一次来，先读[第一局](https://github.com/wd-fz/wdfz/wiki/第一局)和[新手操作](https://github.com/wd-fz/wdfz/wiki/新手操作)。已经迷路了就看[校园路线](https://github.com/wd-fz/wdfz/wiki/校园路线)，遇到怪事就按征兆查[异象图鉴](https://github.com/wd-fz/wdfz/wiki/异象图鉴)。想自己解谜，可以先跳过后面的逃离攻略。
 
-## 遇到问题时
+> **版本提示**　本手册以 v0.8.3 为准。当前网页游戏和 17d8013 快照还沿用原来的搜物交互。[场景搜查](https://github.com/wd-fz/wdfz/wiki/场景搜查)中标有新版的做法已合入主线，随正式版开放。
 
-| 章节 | 可以查到 |
-| --- | --- |
-| [新手操作](https://github.com/wd-fz/wdfz/wiki/新手操作) | 键鼠、触屏和快捷键 |
-| [天赋与考试](https://github.com/wd-fz/wdfz/wiki/天赋与考试) | 选择天赋、答题与监考注意 |
-| [背包与负重](https://github.com/wd-fz/wdfz/wiki/背包与负重) | 双手持物、整理、丢弃与移速 |
-| [校园路线](https://github.com/wd-fz/wdfz/wiki/校园路线) | 教学楼、实验楼、行政楼与车库 |
-| [纸飞机](https://github.com/wd-fz/wdfz/wiki/纸飞机) | 找到纸飞机、离开或送回原窗 |
-| [巡察与天气](https://github.com/wd-fz/wdfz/wiki/巡察与天气) | 躲避巡察、恢复体力、应对暴雪和浓雾 |
-| [联机与存档](https://github.com/wd-fz/wdfz/wiki/联机与存档) | 组队、安卓安装包、网页版和存档 |
-| [常见问题](https://github.com/wd-fz/wdfz/wiki/常见问题) | 界面、拾取、卡顿及读档排查 |
+## 玩家手册
+
+**入校**　[第一局](https://github.com/wd-fz/wdfz/wiki/第一局) · [故事背景](https://github.com/wd-fz/wdfz/wiki/故事背景) · [新手操作](https://github.com/wd-fz/wdfz/wiki/新手操作) · [天赋与考试](https://github.com/wd-fz/wdfz/wiki/天赋与考试)
+
+**生存**　[课表与点名](https://github.com/wd-fz/wdfz/wiki/课表与点名) · [生存状态](https://github.com/wd-fz/wdfz/wiki/生存状态) · [背包与负重](https://github.com/wd-fz/wdfz/wiki/背包与负重) · [场景搜查](https://github.com/wd-fz/wdfz/wiki/场景搜查)
+
+**探索**　[校园路线](https://github.com/wd-fz/wdfz/wiki/校园路线) · [场景图鉴](https://github.com/wd-fz/wdfz/wiki/场景图鉴) · [巡察与天气](https://github.com/wd-fz/wdfz/wiki/巡察与天气) · [异象图鉴](https://github.com/wd-fz/wdfz/wiki/异象图鉴) · [纸飞机](https://github.com/wd-fz/wdfz/wiki/纸飞机)
+
+**调查**　[手机与调查](https://github.com/wd-fz/wdfz/wiki/手机与调查) · [逃离路线](https://github.com/wd-fz/wdfz/wiki/逃离路线) · [车库与驾驶](https://github.com/wd-fz/wdfz/wiki/车库与驾驶)
+
+**更多**　[联机与存档](https://github.com/wd-fz/wdfz/wiki/联机与存档) · [其他玩法](https://github.com/wd-fz/wdfz/wiki/其他玩法) · [调查档案](https://github.com/wd-fz/wdfz/wiki/调查档案) · [常见问题](https://github.com/wd-fz/wdfz/wiki/常见问题)
+
+![写下姓名前的考场](https://raw.githubusercontent.com/wiki/wd-fz/wdfz/images/exam.webp)

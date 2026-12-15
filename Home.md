@@ -8,7 +8,7 @@
 
 第一次来，先读[第一局](https://github.com/wd-fz/wdfz/wiki/第一局)和[新手操作](https://github.com/wd-fz/wdfz/wiki/新手操作)。已经迷路了就看[校园路线](https://github.com/wd-fz/wdfz/wiki/校园路线)，遇到怪事就按征兆查[异象图鉴](https://github.com/wd-fz/wdfz/wiki/异象图鉴)。想自己解谜，可以先跳过后面的逃离攻略。
 
-> **版本提示**　本手册以 v0.8.3 为准。当前网页游戏和 17d8013 快照还沿用原来的搜物交互。[场景搜查](https://github.com/wd-fz/wdfz/wiki/场景搜查)中标有新版的做法已合入主线，随正式版开放。
+> **版本提示**　本手册以 v0.8.3 正式版为准。此前的 17d8013 快照沿用旧搜物交互。新版操作见[场景搜查](https://github.com/wd-fz/wdfz/wiki/场景搜查)。
 
 ## 玩家手册
 
